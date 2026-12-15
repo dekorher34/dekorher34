@@ -2,7 +2,7 @@
 
 Yapımcı / Developer: Dekorher · dekorher@gmail.com
 
-Son güncelleme / Last updated: 21 Kasım 2026 / November 21, 2026
+Son güncelleme / Last updated: 16 Aralık 2026 / December 16, 2026
 
 
 
@@ -77,6 +77,8 @@ Notibubble Pro (ömür boyu paket) Google Play üzerinden satılır. Ödeme bilg
 - Kullanım erişimi: yalnızca adada "Bu uygulamalar açıkken gizle" seçeneğini açarsan, o an önde hangi uygulamanın açık olduğunu anlamak için. Kullanım bilgisi saklanmaz, gönderilmez.
 
 - Rahatsız Etmeyin erişimi: yalnızca adadaki hızlı kontrollerden sessiz modu açıp kapatman için.
+
+- **Konum:** yalnızca uygulamadan fotoğraf ya da video çektiğinde ve sen izin verirsen; çekim yerini o fotoğrafa ya da video notuna yazmak ve adresini göstermek için. Arka planda konum alınmaz. Adresi telefonun kendi adres hizmeti bulur, bunun için koordinat o hizmete iletilebilir. Konum geliştiriciye gönderilmez. "Konumu göster" kapalıyken adres aranmaz ve paylaştığın fotoğrafın kopyasından konum silinir; açıkken paylaştığın fotoğrafla birlikte konum da gidebilir. İzin vermezsen çekim konumsuz yapılır.
 
 - Parmak izi / yüz tanıma: kilitli mesajları açmak için Android'in kendi doğrulamasını kullanır; Notibubble parmak izine ya da yüz verisine erişmez.
 
@@ -165,6 +167,8 @@ Notibubble Pro (lifetime pack) is sold through Google Play. Payment details are 
 - Usage access: only if you turn on "Hide while these apps are open" for the island, to know which app is currently in front. Usage data is not stored or sent.
 
 - Do Not Disturb access: only so you can switch silent mode from the island's quick controls.
+
+- **Location:** only when you take a photo or video from the app and only if you allow it; to write the place into that photo or video note and show its address. Location is never read in the background. The address comes from your phone's own address service, and the coordinates may be passed to that service for this. Location is not sent to the developer. While "Show location" is off, no address is looked up and the location is removed from the copy of the photo you share; while it is on, the location may go along with the photo you share. If you do not allow it, photos and videos are taken without a location.
 
 - Fingerprint / face unlock: Android's own verification is used to open locked messages; Notibubble never accesses fingerprint or face data.
 
