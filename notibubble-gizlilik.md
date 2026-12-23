@@ -2,7 +2,7 @@
 
 Yapımcı / Developer: Dekorher · dekorher@gmail.com
 
-Son güncelleme / Last updated: 22 Aralık 2026 / December 22, 2026
+Son güncelleme / Last updated: 23 Aralık 2026 / December 23, 2026
 
 ## Gizlilik Politikası
 
@@ -48,21 +48,15 @@ Notibubble ("uygulama"), gelen bildirimleri balonda, widget'ta ve geçmişte gö
 
 Bir mesajı, notu, fotoğrafı ya da konumu paylaşırsan o da yalnızca seçtiğin uygulamaya verilir. O uygulamanın kendi gizlilik koşulları geçerlidir.
 
-## Erişilebilirlik izni: Tam içerik (isteğe bağlı)
-
-Bazı bildirimler mesajın yalnızca başını taşır. "Tam içerik"i açıp erişilebilirlik iznini verirsen, **yalnızca balonda Bulut'a bastığında** bildirimin geldiği uygulamanın o an ekranda görünen yazısı okunur ve bildirimle birlikte seçtiğin buluta gönderilir.
-
-Arka planda okuma yapılmaz. Yazdığın yazılar ve şifre alanları okunmaz. Okunan yazı geliştiriciye gönderilmez. İzni telefonun Erişilebilirlik ayarlarından istediğin an kapatabilirsin.
-
 ## Konum (isteğe bağlı)
 
 Konum yalnızca sen izin verirsen ve uygulama kullanılırken alınır. Arka planda konum alınmaz ve konumun geliştiriciye gönderilmez.
 
-- **Yaklaşık konum:** Widget'ta ve bildirim panelinde bulunduğun yerin adını göstermek, not ve hatırlatmalara yer eklemek ve konumunu paylaşmak için. Yaklaşık 100 metreye yuvarlanır. "Konumu kendiliğinden ekle" anahtarıyla kapatırsın.
+- **Uygulamadaki konum:** Widget'ta ve bildirim panelinde bulunduğun yerin adını göstermek, not ve hatırlatmalara yer eklemek ve konumunu paylaşmak için. Tam konum izni verirsen bulunduğun yer tam olarak kullanılır; yalnız yaklaşık konum izni verirsen yaklaşık 100 metreye yuvarlanır. "Konumu kendiliğinden ekle" anahtarıyla kapatırsın.
 
 - **Tam konum:** Uygulamadan fotoğraf ya da video çektiğinde, çekim yerini fotoğrafın içine ya da video notuna yazmak için.
 
-- **Geçmiş konumlar:** Bulunan yaklaşık konumların en yeni 500'ü yalnızca telefonunda saklanır. Ayarlar'daki "Geçmiş konumlar" sayfasından hepsini silebilirsin.
+- **Geçmiş konumlar:** Bulunan konumların en yeni 500'ü yalnızca telefonunda saklanır. Ayarlar'daki "Geçmiş konumlar" sayfasından hepsini silebilirsin.
 
 - **Adres bulma:** Koordinat, adresi bulması için telefonun kendi adres hizmetine gider. Çoğu telefonda bu hizmeti Google sağlar.
 
@@ -80,7 +74,7 @@ Konum yalnızca sen izin verirsen ve uygulama kullanılırken alınır. Arka pla
 
 "Hata bildir"e basarsan e-posta uygulamanda geliştiriciye (dekorher@gmail.com) gidecek bir e-posta hazırlanır. İçinde seçtiğin sorun ve yazdığın not, uygulama ve Android sürümü, telefon modeli, dil, pil, izinlerin durumu, kayıtlı bildirim ve engellenen uygulama sayısı, son açtığın ekranlar ve son 20 hatanın teknik kaydı bulunur.
 
-Mesajların, gönderenler ve uygulama adları rapora eklenmez. E-postayı sen görür ve sen gönderirsin; göndermezsen hiçbir şey gitmez.
+Mesajların, gönderenler ve uygulama adları rapora eklenmez. E-postayı sen görür ve sen gönderirsin; göndermezsen hiçbir şey gitmez. Posta kutusu düğmesine basarsan o an açık olan uygulama sayfasının ya da bastığın widget'ın resmi eklenir; widget resminde mesajların görünebilir. Resimde görünen her şey onunla birlikte gider; göndermeden önce çıkarabilirsin.
 
 ## Çökme raporları (Firebase Crashlytics)
 
@@ -116,7 +110,7 @@ Notibubble Pro aylık ya da yıllık abonelikle veya tek seferlik ömür boyu sa
 
 - **Tam zamanlı alarm:** fatura alarmları ve hatırlatmalar tam saatinde çalsın diye.
 
-- **Erişilebilirlik, konum ve ekran yakalama:** yukarıda anlatıldığı gibi, yalnızca sen açarsan.
+- **Konum ve ekran yakalama:** yukarıda anlatıldığı gibi, yalnızca sen açarsan.
 
 - **İnternet ve ağ durumu:** Drive yedeği, Google Play satın almaları, açarsan çökme raporu ve "PDF'i aç" ile indirdiğin dosya için.
 
@@ -190,21 +184,15 @@ If you tap "Back up now", or if "Automatic sync" is on in Pro after you have gra
 
 If you share a message, note, photo or location, it is given only to the app you choose. That app's own privacy terms apply.
 
-## Accessibility permission: Full content (optional)
-
-Some notifications carry only the start of a message. If you turn on "Full content" and grant the accessibility permission, the text visible on screen in the app the notification came from is read **only when you tap Cloud on the bubble**, and is sent to the cloud you choose together with the notification.
-
-Nothing is read in the background. Text you are typing and password fields are not read. The text is not sent to the developer. You can turn the permission off at any time in your phone's Accessibility settings.
-
 ## Location (optional)
 
 Location is used only if you allow it and while the app is in use. It is never read in the background and is not sent to the developer.
 
-- **Approximate location:** To show the name of the place you are in on the widget and in the notification panel, to add a place to notes and reminders, and to share your location. It is rounded to about 100 metres. You can switch it off with "Add location automatically".
+- **Location in the app:** To show the name of the place you are in on the widget and in the notification panel, to add a place to notes and reminders, and to share your location. If you allow precise location, your exact place is used; if you allow only approximate location, it is rounded to about 100 metres. You can switch it off with "Add location automatically".
 
 - **Precise location:** When you take a photo or video from the app, to write the place into the photo or the video note.
 
-- **Location history:** The newest 500 approximate locations are kept only on your phone. You can delete them all on the "Location history" page in Settings.
+- **Location history:** The newest 500 locations are kept only on your phone. You can delete them all on the "Location history" page in Settings.
 
 - **Finding the address:** The coordinates go to your phone's own address service to find the address. On most phones Google provides this service.
 
@@ -222,7 +210,7 @@ Location is used only if you allow it and while the app is in use. It is never r
 
 If you tap "Report a bug", an email to the developer (dekorher@gmail.com) is prepared in your email app. It contains the problem you chose and the note you wrote, the app and Android version, phone model, language, battery, the state of permissions, the number of saved notifications and blocked apps, the last screens you opened and the technical record of the last 20 errors.
 
-Your messages, senders and the names of the apps they came from are not included. You see the email and send it yourself; if you don't send it, nothing is sent.
+Your messages, senders and the names of the apps they came from are not included. You see the email and send it yourself; if you don't send it, nothing is sent. If you tap the mailbox button, a picture of the app page open at that moment, or of the widget you tapped, is added; your messages may be visible in the widget picture. Whatever is visible in the picture is sent with it; you can remove it before sending.
 
 ## Crash reports (Firebase Crashlytics)
 
@@ -258,7 +246,7 @@ Notibubble Pro is bought through Google Play with a monthly or yearly subscripti
 
 - **Exact alarms:** so bill alarms and reminders ring on time.
 
-- **Accessibility, location and screen capture:** as described above, only if you turn them on.
+- **Location and screen capture:** as described above, only if you turn them on.
 
 - **Internet and network state:** for Drive backup, Google Play purchases, crash reports if you turn them on, and files you download with "Open PDF".
 
