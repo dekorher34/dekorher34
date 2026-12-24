@@ -2,7 +2,7 @@
 
 Yapımcı / Developer: Dekorher · dekorher@gmail.com
 
-Son güncelleme / Last updated: 23 Aralık 2026 / December 23, 2026
+Son güncelleme / Last updated: 24 Aralık 2026 / December 24, 2026
 
 [Türkçe](#gizlilik-politikası) · [English](#privacy-policy)
 
@@ -36,7 +36,7 @@ Notibubble ("uygulama"), gelen bildirimleri balonda, widget'ta ve geçmişte gö
 
 ## Buluta gönderme ve paylaşma
 
-Mesaj penceresindeki yedekleme düğmelerine ya da balondaki Bulut düğmesine bastığında o mesajın aslı (uygulama, gönderen, saat, metin, aynı sohbetin mesajları ve resmi) TXT, PDF ya da resim olarak **senin seçtiğin uygulamaya, buluta ya da klasöre** gider; örneğin telefonundaki Drive uygulamasına. Notibubble bulut hesabına bağlanmaz ve şifreni görmez. Sen basmadan hiçbir şey gönderilmez.
+Mesaj penceresindeki yedekleme düğmelerine ya da balondaki Bulut düğmesine bastığında o mesajın aslı (uygulama, gönderen, saat, metin, aynı sohbetin mesajları ve resmi) TXT, PDF ya da resim olarak **senin seçtiğin uygulamaya, buluta ya da klasöre** gider; örneğin telefonundaki Dropbox uygulamasına. Notibubble bulut hesabına bağlanmaz ve şifreni görmez. Sen basmadan hiçbir şey gönderilmez.
 
 Bir mesajı, notu, fotoğrafı ya da konumu paylaşırsan o da yalnızca seçtiğin uygulamaya verilir. O uygulamanın kendi gizlilik koşulları geçerlidir.
 
@@ -50,7 +50,7 @@ Konum yalnızca sen izin verirsen ve uygulama kullanılırken alınır. Arka pla
 
 - **Geçmiş konumlar:** Bulunan konumların en yeni 500'ü yalnızca telefonunda saklanır. Ayarlar'daki "Geçmiş konumlar" sayfasından hepsini silebilirsin.
 
-- **Adres bulma:** Koordinat, adresi bulması için telefonun kendi adres hizmetine gider. Çoğu telefonda bu hizmeti Google sağlar.
+- **Adres bulma:** Koordinat, adresi bulması için telefonun kendi adres hizmetine gider.
 
 - **Paylaşma:** "Konumu göster" kapalıyken paylaşılan fotoğraf kopyasından konum silinir. Açıkken fotoğrafla birlikte konum da gider.
 
@@ -58,9 +58,11 @@ Konum yalnızca sen izin verirsen ve uygulama kullanılırken alınır. Arka pla
 
 - QR okutma ve faturadaki yazıyı okuma Google'ın ML Kit araçlarıyla telefonda yapılır. Görüntüler gönderilmez; bu araçlar Google'a cihaz ve kullanım teşhis bilgisi gönderebilir.
 
+- **Sesle yazma:** Mikrofon düğmesine basarsan telefonun kendi konuşma penceresi açılır ve sesini o hizmet yazıya çevirir; onun gizlilik koşulları geçerlidir. Notibubble ses kaydetmez.
+
 - Ekran görüntüsü yalnızca sen düğmeye basıp telefonun kendi izin penceresini onaylayınca, tek kare olarak alınır.
 
-- Bir yazıyı aratırsan tarayıcında Google araması açılır. Mesajdaki PDF bağlantısında "PDF'i aç"a basarsan dosya o bağlantıdaki siteden telefonuna indirilir.
+- Bir yazıyı aratırsan tarayıcında Bing araması açılır. Mesajdaki PDF bağlantısında "PDF'i aç"a basarsan dosya o bağlantıdaki siteden telefonuna indirilir.
 
 ## Hata raporu
 
@@ -82,7 +84,7 @@ Mesajların, gönderenler ve uygulama adları rapora eklenmez. E-postayı sen g�
 
 ## Satın almalar
 
-Notibubble Pro aylık ya da yıllık abonelikle veya tek seferlik ömür boyu satın almayla Huawei AppGallery üzerinden alınır. Ödemeyi Huawei işler; uygulama kart bilgilerini görmez. Neleri satın aldığın Huawei'den sorulur ve sonucu telefonunda saklanır.
+Notibubble Pro aylık ya da yıllık abonelikle veya tek seferlik ömür boyu satın almayla Huawei AppGallery üzerinden alınır. Satış açılana kadar Pro ücretsiz kalır. Ödemeyi Huawei işler; uygulama kart bilgilerini görmez. Neleri satın aldığın Huawei'den sorulur ve sonucu telefonunda saklanır.
 
 ## İzinler
 
@@ -102,7 +104,7 @@ Notibubble Pro aylık ya da yıllık abonelikle veya tek seferlik ömür boyu sa
 
 - **Titreşim:** dokunuşlarda ve kurallarda. Dokunuş titreşimi açık gelir, ayarlardan kapatılır.
 
-- **Takvim (okuma ve yazma):** yalnızca açarsan; etkinliklerini göstermek ve seçtiğin bildirimleri ya da notları takvimine eklemek için. Eklenen etkinlik, o takvimin hesabıyla (ör. Google Takvim) eşitlenir. Geliştiriciye gönderilmez.
+- **Takvim (okuma ve yazma):** yalnızca açarsan; etkinliklerini göstermek ve seçtiğin bildirimleri ya da notları takvimine eklemek için. Eklenen etkinlik, o takvimin hesabıyla eşitlenir. Geliştiriciye gönderilmez.
 
 - **Kullanım erişimi:** yalnızca seçtiğin uygulamalar açıkken adanın gizlenmesini açarsan, önde hangi uygulamanın olduğunu anlamak için. Saklanmaz, gönderilmez.
 
@@ -158,7 +160,7 @@ Notibubble ("the app") is an Android app that shows incoming notifications in a 
 
 ## Sending to the cloud and sharing
 
-When you tap the backup buttons in the message window or the Cloud button on the bubble, the original message (app, sender, time, text, messages of the same chat and its picture) is sent as TXT, PDF or image to **the app, cloud or folder you choose**, for example the Drive app on your phone. Notibubble does not connect to your cloud account and never sees your password. Nothing is sent unless you tap.
+When you tap the backup buttons in the message window or the Cloud button on the bubble, the original message (app, sender, time, text, messages of the same chat and its picture) is sent as TXT, PDF or image to **the app, cloud or folder you choose**, for example the Dropbox app on your phone. Notibubble does not connect to your cloud account and never sees your password. Nothing is sent unless you tap.
 
 If you share a message, note, photo or location, it is given only to the app you choose. That app's own privacy terms apply.
 
@@ -172,7 +174,7 @@ Location is used only if you allow it and while the app is in use. It is never r
 
 - **Location history:** The newest 500 locations are kept only on your phone. You can delete them all on the "Location history" page in Settings.
 
-- **Finding the address:** The coordinates go to your phone's own address service to find the address. On most phones Google provides this service.
+- **Finding the address:** The coordinates go to your phone's own address service to find the address.
 
 - **Sharing:** While "Show location" is off, the location is removed from the copy of the photo you share. While it is on, the location goes along with the photo.
 
@@ -180,9 +182,11 @@ Location is used only if you allow it and while the app is in use. It is never r
 
 - QR scanning and reading text on a bill are done on your phone with Google's ML Kit tools. The images are not sent; these tools may send device and usage diagnostics to Google.
 
+- **Voice typing:** If you tap the microphone button, your phone's own speech window opens and that service turns your voice into text; its privacy terms apply. Notibubble does not record audio.
+
 - A screenshot is taken only when you tap the button and approve the phone's own permission window, and only as a single frame.
 
-- If you search for a text, a Google search opens in your browser. If you tap "Open PDF" for a link in a message, the file is downloaded to your phone from the site in that link.
+- If you search for a text, a Bing search opens in your browser. If you tap "Open PDF" for a link in a message, the file is downloaded to your phone from the site in that link.
 
 ## Error reports
 
@@ -204,7 +208,7 @@ Your messages, senders and the names of the apps they came from are not included
 
 ## Purchases
 
-Notibubble Pro is bought through Huawei AppGallery with a monthly or yearly subscription or a one-time lifetime purchase. Huawei processes the payment; the app never sees your card details. Your purchases are checked with Huawei and the result is stored on your phone.
+Notibubble Pro is bought through Huawei AppGallery with a monthly or yearly subscription or a one-time lifetime purchase. Until sales open, Pro stays free. Huawei processes the payment; the app never sees your card details. Your purchases are checked with Huawei and the result is stored on your phone.
 
 ## Permissions
 
@@ -224,7 +228,7 @@ Notibubble Pro is bought through Huawei AppGallery with a monthly or yearly subs
 
 - **Vibrate:** for touches and rules. Touch vibration is on by default and can be turned off in settings.
 
-- **Calendar (read and write):** only if you turn it on; to show your events and add the notifications or notes you choose to your calendar. An added event syncs with that calendar's account (e.g. Google Calendar). It is not sent to the developer.
+- **Calendar (read and write):** only if you turn it on; to show your events and add the notifications or notes you choose to your calendar. An added event syncs with that calendar's account. It is not sent to the developer.
 
 - **Usage access:** only if you choose to hide the island while certain apps are open, to know which app is in front. Not stored or sent.
 
