@@ -2,7 +2,7 @@
 
 Yapımcı / Developer: Dekorher · dekorher@gmail.com
 
-Son güncelleme / Last updated: 23 Aralık 2026 / December 23, 2026
+Son güncelleme / Last updated: 25 Aralık 2026 / December 25, 2026
 
 ## Gizlilik Politikası
 
@@ -50,7 +50,12 @@ Bir mesajı, notu, fotoğrafı ya da konumu paylaşırsan o da yalnızca seçti�
 
 ## Konum (isteğe bağlı)
 
-Konum yalnızca sen izin verirsen ve uygulama kullanılırken alınır. Arka planda konum alınmaz ve konumun geliştiriciye gönderilmez.
+**Konumunu biz toplamıyoruz.** Sunucumuz yok; konumun telefonunda kalır. Yalnızca sen izin verirsen ve uygulama kullanılırken alınır, arka planda alınmaz. Telefonundan yalnız şu durumlarda çıkar:
+
+- Sen paylaşır, Drive'a koyar ya da buluta gönderirsen seçtiğin yere gider.
+- Adres yazılabilsin diye koordinat telefonun adres hizmetine (çoğu telefonda Google) iletilir; konum açıkken bu kendiliğinden olur.
+- Harita bağlantısına dokunursan harita uygulaması açılır.
+- Hata raporuna eklenen resimde adres görünüyorsa ve e-postayı gönderirsen bize de ulaşır; resmi göndermeden önce çıkarabilirsin.
 
 - **Uygulamadaki konum:** Widget'ta ve bildirim panelinde bulunduğun yerin adını göstermek, not ve hatırlatmalara yer eklemek ve konumunu paylaşmak için. Tam konum izni verirsen bulunduğun yer tam olarak kullanılır; yalnız yaklaşık konum izni verirsen yaklaşık 100 metreye yuvarlanır. "Konumu kendiliğinden ekle" anahtarıyla kapatırsın.
 
@@ -64,17 +69,21 @@ Konum yalnızca sen izin verirsen ve uygulama kullanılırken alınır. Arka pla
 
 ## QR, fatura okuma ve ekran görüntüsü
 
-- QR okutma ve faturadaki yazıyı okuma Google'ın ML Kit araçlarıyla telefonda yapılır. Görüntüler gönderilmez; bu araçlar Google'a cihaz ve kullanım teşhis bilgisi gönderebilir.
+- QR okutma ve faturadaki yazıyı okuma Google'ın ML Kit araçlarıyla telefonda yapılır. Görüntüler gönderilmez; bu araçlar Google'a teknik bilgi gönderebilir: cihaz modeli, Android ve uygulama sürümü, hata, hız ve kullanım bilgisi, bir cihaz ya da kurulum kimliği.
 
 - Ekran görüntüsü yalnızca sen düğmeye basıp telefonun kendi izin penceresini onaylayınca, tek kare olarak alınır.
 
 - Bir yazıyı aratırsan tarayıcında Google araması açılır. Mesajdaki PDF bağlantısında "PDF'i aç"a basarsan dosya o bağlantıdaki siteden telefonuna indirilir.
 
+## Sesle yazma
+
+Not, hızlı not ya da hata bildir penceresindeki mikrofona basınca telefonun kendi konuşma penceresi açılır (çoğu telefonda Google). Konuşman yazıya çevrilmek üzere o hizmete gider ve internet üzerinden işlenebilir. Uygulamanın mikrofon izni yoktur; sesi kaydetmez ya da saklamaz, yalnızca çıkan yazıyı alır.
+
 ## Hata raporu
 
-"Hata bildir"e basarsan e-posta uygulamanda geliştiriciye (dekorher@gmail.com) gidecek bir e-posta hazırlanır. İçinde seçtiğin sorun ve yazdığın not, uygulama ve Android sürümü, telefon modeli, dil, pil, izinlerin durumu, kayıtlı bildirim ve engellenen uygulama sayısı, son açtığın ekranlar ve son 20 hatanın teknik kaydı bulunur.
+"Hata bildir"e basarsan e-posta uygulamanda geliştiriciye (dekorher@gmail.com) gidecek bir e-posta hazırlanır. İçinde seçtiğin sorun ve yazdığın not, uygulama ve Android sürümü, telefon modeli, dil, pil, izinlerin durumu, kayıtlı bildirim ve engellenen uygulama sayısı, son bildirimin ne kadar önce geldiği, son açtığın ekranlar, son 20 hatanın teknik kaydı ve Android'in uygulamanın neden kapandığına dair kaydı bulunur.
 
-Mesajların, gönderenler ve uygulama adları rapora eklenmez. E-postayı sen görür ve sen gönderirsin; göndermezsen hiçbir şey gitmez. Posta kutusu düğmesine basarsan o an açık olan uygulama sayfasının ya da bastığın widget'ın resmi eklenir; widget resminde mesajların görünebilir. Resimde görünen her şey onunla birlikte gider; göndermeden önce çıkarabilirsin.
+Mesajların, gönderenler ve uygulama adları raporun yazısına eklenmez. E-postayı sen görür ve sen gönderirsin; göndermezsen hiçbir şey gitmez. Posta kutusu düğmesine basarsan o an açık olan uygulama sayfasının ya da bastığın widget'ın resmi eklenir; widget resminde mesajların görünebilir. İstersen telefonundan bir fotoğraf da ekleyebilirsin; küçültülüp yeniden kaydedildiği için içindeki konum bilgisi gitmez. Resimlerde görünen her şey onlarla birlikte gider; göndermeden önce çıkarabilirsin.
 
 ## Çökme raporları (Firebase Crashlytics)
 
@@ -134,7 +143,7 @@ Gizlilikle ilgili her türlü soru, görüş ya da veri silme talebin için bana
 
 ## Çocukların gizliliği
 
-Bu uygulama 13 yaşın altındaki çocuklara yönelik değildir ve bilerek çocuklardan herhangi bir kişisel veri toplamaz.
+Bu uygulama 18 yaşın altındakilere yönelik değildir ve bilerek onlardan herhangi bir kişisel veri toplamaz.
 
 ## Değişiklikler
 
@@ -186,7 +195,12 @@ If you share a message, note, photo or location, it is given only to the app you
 
 ## Location (optional)
 
-Location is used only if you allow it and while the app is in use. It is never read in the background and is not sent to the developer.
+**We do not collect your location.** We have no server; your location stays on your phone. It is used only if you allow it and while the app is in use, never in the background. It leaves your phone only in these cases:
+
+- If you share it, save it to Drive or send it to a cloud, it goes where you choose.
+- To show an address, the coordinates are passed to your phone's address service (Google on most phones); while location is on this happens automatically.
+- If you tap a map link, a map app opens.
+- If an address is visible in a picture attached to a bug report and you send the email, it reaches us too; you can remove the picture before sending.
 
 - **Location in the app:** To show the name of the place you are in on the widget and in the notification panel, to add a place to notes and reminders, and to share your location. If you allow precise location, your exact place is used; if you allow only approximate location, it is rounded to about 100 metres. You can switch it off with "Add location automatically".
 
@@ -200,17 +214,21 @@ Location is used only if you allow it and while the app is in use. It is never r
 
 ## QR, bill reading and screenshots
 
-- QR scanning and reading text on a bill are done on your phone with Google's ML Kit tools. The images are not sent; these tools may send device and usage diagnostics to Google.
+- QR scanning and reading text on a bill are done on your phone with Google's ML Kit tools. The images are not sent; these tools may send technical information to Google: device model, Android and app version, error, speed and usage data, and a device or installation identifier.
 
 - A screenshot is taken only when you tap the button and approve the phone's own permission window, and only as a single frame.
 
 - If you search for a text, a Google search opens in your browser. If you tap "Open PDF" for a link in a message, the file is downloaded to your phone from the site in that link.
 
+## Voice typing
+
+When you tap the microphone in a note, quick note or bug report window, your phone's own speech window opens (Google on most phones). Your speech goes to that service to be turned into text and may be processed online. The app has no microphone permission; it does not record or keep the audio and only receives the resulting text.
+
 ## Error reports
 
-If you tap "Report a bug", an email to the developer (dekorher@gmail.com) is prepared in your email app. It contains the problem you chose and the note you wrote, the app and Android version, phone model, language, battery, the state of permissions, the number of saved notifications and blocked apps, the last screens you opened and the technical record of the last 20 errors.
+If you tap "Report a bug", an email to the developer (dekorher@gmail.com) is prepared in your email app. It contains the problem you chose and the note you wrote, the app and Android version, phone model, language, battery, the state of permissions, the number of saved notifications and blocked apps, how long ago the last notification arrived, the last screens you opened, the technical record of the last 20 errors and Android's record of why the app closed.
 
-Your messages, senders and the names of the apps they came from are not included. You see the email and send it yourself; if you don't send it, nothing is sent. If you tap the mailbox button, a picture of the app page open at that moment, or of the widget you tapped, is added; your messages may be visible in the widget picture. Whatever is visible in the picture is sent with it; you can remove it before sending.
+Your messages, senders and the names of the apps they came from are not included in the text of the report. You see the email and send it yourself; if you don't send it, nothing is sent. If you tap the mailbox button, a picture of the app page open at that moment, or of the widget you tapped, is added; your messages may be visible in the widget picture. You can also add a photo from your phone; it is resized and saved again, so its location data is not sent. Whatever is visible in the pictures is sent with them; you can remove them before sending.
 
 ## Crash reports (Firebase Crashlytics)
 
@@ -270,7 +288,7 @@ For any question, comment or data deletion request about privacy, you can reach 
 
 ## Children's privacy
 
-This app is not directed at children under 13 and does not knowingly collect any personal data from children.
+This app is not directed at anyone under 18 and does not knowingly collect any personal data from them.
 
 ## Changes
 
